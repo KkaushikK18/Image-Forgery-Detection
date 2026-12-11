@@ -1,5 +1,3 @@
-# TEAM MEMBERS - KAUSHIK KUMAR(23BPS1077), AKASH SINGH(23BPS1031), PRAJJWAL SAGGAR(23BPS1057)
-
 # Deep Learning Based Image Forgery Detection Using Convolutional Neural Networks
 
 ---
@@ -405,3 +403,7 @@ The model was evaluated on the held-out **test set** (1,948 images never seen du
 10. Wu, Y., AbdAlmageed, W., & Natarajan, P. (2019). *ManTra-Net: Manipulation Tracing Network*. IEEE CVPR.
 
 ---
+
+## 10. Future Work
+
+1. Change the architecture from CNNs to ViT(Vision Transformer)
